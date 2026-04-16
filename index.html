@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Design Forge | Certificate Portal 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-glow: #00ff88;
+      --secondary-glow: #60efff;
+      --accent-yellow: #fcc30b;
+      --glass-bg: rgba(255, 255, 255, 0.05);
+      --glass-border: rgba(255, 255, 255, 0.1);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #030708;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(0, 255, 136, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(96, 239, 255, 0.1) 0%, transparent 40%);
+      color: white;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    /* Brand Header */
+    .brand-title {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--primary-glow);
+      margin-bottom: 8px;
+      text-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+    }
+
+    h1 {
+      font-size: clamp(32px, 9vw, 52px);
+      margin: 0;
+      font-weight: 800;
+      line-height: 1.1;
+      background: linear-gradient(135deg, #ffffff 30%, #a5f3fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--glass-border);
+      color: #94a3b8;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 30px;
+      display: inline-block;
+    }
+
+    /* Main Interface Box */
+    .box {
+      background: var(--glass-bg);
+      backdrop-filter: blur(25px);
+      -webkit-backdrop-filter: blur(25px);
+      padding: 40px 30px;
+      border-radius: 30px;
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+    }
+
+    input {
+      width: 100%;
+      padding: 18px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      color: white;
+      font-size: 16px;
+      margin-bottom: 20px;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--primary-glow);
+      background: rgba(0, 255, 136, 0.05);
+    }
+
+    button {
+      width: 100%;
+      padding: 18px;
+      background: #ffffff;
+      color: #000;
+      border: none;
+      border-radius: 16px;
+      font-weight: 800;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    button:hover {
+      background: var(--primary-glow);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 255, 136, 0.2);
+    }
+
+    /* Footer Section */
+    .footer {
+      margin-top: 40px;
+      padding-top: 25px;
+      border-top: 1px solid var(--glass-border);
+    }
+
+    .dev-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+
+    .dev-team {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .dev-team span {
+      background: linear-gradient(to right, #fff, #94a3b8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .contact-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 10px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      color: #cbd5e1;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: 0.3s;
+    }
+
+    .contact-bar:hover {
+      border-color: var(--primary-glow);
+      color: #fff;
+    }
+
+    #result { margin-top: 25px; min-height: 40px; }
+    
+    .download-btn {
+      background: linear-gradient(135deg, var(--primary-glow), var(--secondary-glow));
+      color: #000;
+      padding: 15px 30px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      animation: slideUp 0.4s ease-out;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="brand-title">Design Forge</div>
+  <h1>Certificate Portal</h1>
+  <div class="badge">Workshop & Integrated Project Design 2026</div>
+
+  <div class="box">
+    <input type="text" id="idInput" placeholder="Enter Registration ID">
+    <button onclick="getCertificate()">Verify Identity</button>
+    <div id="result"></div>
+  </div>
+
+  <div class="footer">
+    <div class="dev-label">System Architecture & Design</div>
+    <div class="dev-team">
+      <span>Dushyant</span> <small style="color:#475569; font-weight:400; margin: 0 8px;">&</small> <span>Prathmesh</span>
+    </div>
+    
+    <a href="tel:+919156077844" class="contact-bar">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+      </svg>
+      +91 9156077844
+    </a>
+  </div>
+</div>
+
+<script>
+const data = {
+  "S1_EPD_01": "https://drive.google.com/uc?export=download&id=1UQlkRrX6yaGSMJhu0dmZfQpQfZ2YdMvG",
+  "S1_EPD_02": "https://drive.google.com/uc?export=download&id=1BzA5J0cjL0mDQajtFik5MrWl1CrJQCr-",
+  "S1_EPD_03": "https://drive.google.com/uc?export=download&id=1QszP9CCLf1OLqDeRvJl34fLV91Bx0CGz",
+  "S1_EPD_04": "https://drive.google.com/uc?export=download&id=1wc0Tv51lOUg-SiOD2792QNjmC4adPbE3",
+  "S1_EPD_05": "https://drive.google.com/uc?export=download&id=11pR10fMrXUOv06w6myD1kgWmURoME9Nc",
+  "S2_EPD_01": "https://drive.google.com/uc?export=download&id=11W2XgBpBd_jDKBPVMQK66iIC4509D_cf",
+  "S2_EPD_03": "https://drive.google.com/uc?export=download&id=1R5DNsJtibApM_P_KHu8lkFYgavqkQSIH",
+  "S2_EPD_04": "https://drive.google.com/uc?export=download&id=1q2Wpuc8IrSO2TFvVo65ZRvfE81ctbYoI",                      
+  "S3_EPD_02": "https://drive.google.com/uc?export=download&id=1vLl-PP_gxEStiOroVwZ_-e1jvbqfXNbl",                        
+  "S3_EPD_03": "https://drive.google.com/uc?export=download&id=1c59ecC4ezybbn7l__sbVi3Cj0r4EoNpM",                        
+  "S4_EPD_01": "https://drive.google.com/uc?export=download&id=1X7ao5CkdcmcGpF5lTb4usuB9czmPGcWG",                        
+  "S4_EPD_02": "https://drive.google.com/uc?export=download&id=1r9roPMitkxOZfF0BPjBryfpSIsgpZb6F",                        
+  "S4_EPD_03": "https://drive.google.com/uc?export=download&id=1usGaaIkF_AKx9diU2H9gAKpUW5qKuvX7",                        
+  "S4_EPD_04": "https://drive.google.com/uc?export=download&id=1CZJiLMkiqjphlQzMz92bxBwSpVK_23aj",                        
+  "S4_EPD_05": "https://drive.google.com/uc?export=download&id=1ctLkkbgju4FsQGEE--MTY3-v1TvRARwa",                        
+  "S4_EPD_06": "https://drive.google.com/uc?export=download&id=1c2SfuVnBYSZVNdDD6_vnZFWihlnesAiz",                        
+  "S5_EPD_01": "https://drive.google.com/uc?export=download&id=1RXuN9a0KJSrJsXi0NUDlC3eI0zMxWvjk",                        
+  "S5_EPD_02": "https://drive.google.com/uc?export=download&id=1lUzr0WN3DzHeH9hkjHMUeKYq_dBfcw97",                        
+  "S5_EPD_03": "https://drive.google.com/uc?export=download&id=1VsQLvNta4EKnf5DltDQz_3DsKFHxO3Qk",                        
+  "S5_EPD_04": "https://drive.google.com/uc?export=download&id=1fWoQZGyqjSwO63ax6ewful8v2xEzwxT_",                        
+  "S5_EPD_05": "https://drive.google.com/uc?export=download&id=18QtOF0K_KcqMGtzZYpndSTnDtkUjRE4t",                        
+  "S6_EPD_01": "https://drive.google.com/uc?export=download&id=13eiXItKw2NX2vT9ej6SNSWI7N2DrhXoa",                        
+  "S6_EPD_02": "https://drive.google.com/uc?export=download&id=1CySGQFtCLDdaNFDXi_okpUWUAGzlB-BT",                        
+  "S6_EPD_03": "https://drive.google.com/uc?export=download&id=1K0Dfrf991tgvwgqNh_AWFpNU7ZfgPZCq",                        
+  "S6_EPD_04": "https://drive.google.com/uc?export=download&id=1a-PimApzCx7Z02RKVs1vkycCKYdJm7V3",                        
+  "S6_EPD_05": "https://drive.google.com/uc?export=download&id=16JUVJ4pMbi4W3nw-QL094qZKaA7qUeQb",                        
+  "S7_EPD_01": "https://drive.google.com/uc?export=download&id=1ksn3FOVFaB_P69ojjYdsMBTq8GA-52KO",                        
+  "S7_EPD_02": "https://drive.google.com/uc?export=download&id=1t1Su1RCTperiKxWKh1-QxXRRYzr3wiLL",                        
+  "S7_EPD_03": "https://drive.google.com/uc?export=download&id=1gHRP0pgsibjHIKr_LdiQuEuNSGmjzJm1",                        
+  "S7_EPD_04": "https://drive.google.com/uc?export=download&id=1Lb9YaGOoHIKFRMXbtbNiX9OA95CKtlH5",                        
+  "S7_EPD_05": "https://drive.google.com/uc?export=download&id=1uWk0mhRHxMJJCBiBAIvZ8u7PjayVccFO",                        
+  "S8_EPD_01": "https://drive.google.com/uc?export=download&id=1LY7wS_gnXqajCyqNnL48ouW_dbm3CSDE",                        
+  "S8_EPD_02": "https://drive.google.com/uc?export=download&id=1MuUe465hTklApBYJj7SRWxFVwa6AisSJ",                        
+  "S8_EPD_03": "https://drive.google.com/uc?export=download&id=1MdV3JA8IZRjid2TUW_AsR6rc744pn5pI",                        
+  "S8_EPD_04": "https://drive.google.com/uc?export=download&id=1IeQGGA0hsrcw5F8l2GciEW0sx0p1GXUG"                     
+};
+
+function getCertificate() {
+  const id = document.getElementById("idInput").value.trim().toUpperCase();
+  const resultDiv = document.getElementById("result");
+
+  if (data[id]) {
+    resultDiv.innerHTML = `
+      <a href="${data[id]}" class="download-btn" target="_blank">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+        Download Certificate
+      </a>`;
+  } else if (id === "") {
+    resultDiv.innerHTML = "";
+  } else {
+    resultDiv.innerHTML = `<span style="color:#ff6b6b; font-weight:600; font-size:14px;">Verification Failed: ID not found</span>`;
+  }
+}
+</script>
+
+</body>
+</html>
